@@ -1,7 +1,7 @@
 ### 6.10 Nullary Type Classes
 unsafePartial에 대해서 더 볼 것
 
-### 7.4
+### 7.4 Lifting Arbitrary Functions
 -- Maybe에 대해서
 -- address <$>
 > :t map address
